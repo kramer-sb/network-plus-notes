@@ -20,4 +20,4 @@ Every note is written in my own words. The official exam objectives are availabl
 
 ## License
 
-Notes are shared for learning. Add a license of your choice (MIT or CC BY 4.0 are common).
+Notes are shared for learning. 
