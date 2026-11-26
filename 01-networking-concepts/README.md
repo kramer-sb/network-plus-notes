@@ -4,7 +4,7 @@ Exam weight: 23%
 
 | Objective | Title | Plan week | Status |
 | --- | --- | --- | --- |
-| [1.1](./1.1-osi-model.md) | Explain concepts related to the Open Systems Interconnection (OSI) reference model. | Week 1 | Not started |
+| [1.1](./1.1-osi-model.md) | Explain concepts related to the Open Systems Interconnection (OSI) reference model. | Week 1 | Started 11/23 |
 | [1.2](./1.2-networking-devices.md) | Compare and contrast networking appliances, applications, and functions. | Week 3 | Not started |
 | [1.3](./1.3-cloud-concepts.md) | Summarize cloud concepts and connectivity options. | Week 4 | Not started |
 | [1.4](./1.4-ports-protocols-traffic.md) | Explain common networking ports, protocols, services, and traffic types. | Week 2 | Not started |
